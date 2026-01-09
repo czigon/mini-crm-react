@@ -1,73 +1,53 @@
-# React + TypeScript + Vite
+# Mini CRM - React + TypeScript
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto de **Mini CRM** desenvolvido com foco em boas práticas de Front-End, organização de código, tipagem forte e experiência do usuário.
 
-Currently, two official plugins are available:
+## 🔍 Funcionalidades
+- Cadastro de clientes
+- Edição de clientes
+- Exclusão de clientes com confirmação
+- Persistência de dados no `localStorage`
+- Simulação de API com loading e tratamento de erro
+- Feedback visual com toasts de sucesso e erro
+- Componentes reutilizáveis e tipados
+- Código limpo e escalável
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tecnologias utilizadas
+- React
+- TypeScript
+- Vite
+- Hooks (useState, useEffect)
+- LocalStorage
+- Git e GitHub
 
-## React Compiler
+## Aprendizados
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este projeto foi desenvolvido para consolidar conhecimentos em:
 
-## Expanding the ESLint configuration
+Componentização no React
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Gerenciamento de estado
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Tipagem com TypeScript
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Boas práticas de organização de projeto
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Simulação de cenários reais de uma aplicação
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Próximos upgrades
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Busca e filtro de clientes
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Skeleton loader
+
+Layout profissional
+
+Integração com API real
+
+Desenvolvido por Caio Zigon
+
+## 🚀 Como executar o projeto
+```bash
+npm install
+npm run dev
+
